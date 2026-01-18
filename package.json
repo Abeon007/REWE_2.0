@@ -1,0 +1,12 @@
+{
+  "name": "rewe-self-checkout-demo",
+  "version": "1.0.0",
+  "description": "REWE Self-Checkout Kiosk Demo",
+  "scripts": {
+    "dev": "python -m http.server 3000",
+    "start": "python -m http.server 3000"
+  },
+  "keywords": ["self-checkout", "kiosk", "rewe", "ui-demo"],
+  "author": "Your Name",
+  "license": "MIT"
+}
